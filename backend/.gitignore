@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Database / Mock Data (ignore JSON database fallback files containing credentials)
+data/
+
+# IDEs and Editors
+.vscode/
+.idea/
+.DS_Store
